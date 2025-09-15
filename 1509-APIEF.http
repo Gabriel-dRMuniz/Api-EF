@@ -1,0 +1,6 @@
+@_1509_APIEF_HostAddress = http://localhost:5003
+
+GET {{_1509_APIEF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
